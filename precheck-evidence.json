@@ -2,6 +2,8 @@
   "name": "Uptime Kuma",
   "app_id": "uptime-kuma",
   "architectures": ["amd64", "arm64"],
+  "evidence": "runtime_evidence_captured",
+  "screenshot_path": "precheck-screenshots/uptime-kuma/x86_64/recheck.png",
   "x86_64_runtime": {
     "status": "http_ok",
     "screenshot": "precheck-screenshots/uptime-kuma/x86_64/recheck.png"
